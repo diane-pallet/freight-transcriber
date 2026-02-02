@@ -1,0 +1,58 @@
+Screen {
+    layout: vertical;
+}
+
+#header {
+    dock: top;
+    height: 1;
+    background: $accent;
+    color: $text;
+    text-style: bold;
+    content-align: center middle;
+    padding: 0 1;
+}
+
+#main {
+    layout: horizontal;
+    height: 1fr;
+}
+
+#transcript-pane {
+    width: 60%;
+    border-right: solid $accent;
+    padding: 0 1;
+}
+
+#explanation-pane {
+    width: 40%;
+    padding: 0 1;
+}
+
+#transcript-pane .pane-title,
+#explanation-pane .pane-title {
+    text-style: bold;
+    color: $accent;
+    margin-bottom: 1;
+}
+
+#footer {
+    dock: bottom;
+    height: 1;
+    background: $surface;
+    color: $text-muted;
+    padding: 0 1;
+}
+
+.term-name {
+    text-style: bold;
+    color: $warning;
+}
+
+.term-explanation {
+    color: $text;
+    margin-bottom: 1;
+}
+
+.timestamp {
+    color: $text-muted;
+}
